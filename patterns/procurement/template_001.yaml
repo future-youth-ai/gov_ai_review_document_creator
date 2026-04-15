@@ -1,0 +1,65 @@
+doc_type: procurement
+template_id: template_001
+name: "标准货物采购招标文件"
+
+sections:
+  - name: "招标公告"
+    structure:
+      - "项目基本信息（项目名称、招标编号、采购内容、预算金额）"
+      - "供应商资格要求（营业执照、相关资质、信用记录）"
+      - "采购清单及技术参数概览"
+      - "投标文件递交要求"
+      - "开标信息"
+    format_style:
+      font: "仿宋_GB2312"
+      title_font: "方正小标宋简体"
+      heading_levels: 3
+      numbering_style: "chinese_nested"
+    typical_length: [600, 1200]
+    tone: "政务公文"
+
+  - name: "采购需求"
+    structure:
+      - "采购清单（名称、规格型号、数量、单位）"
+      - "技术参数要求"
+      - "商务要求（交货期、质保期、付款方式）"
+      - "验收标准和方法"
+    format_style:
+      font: "仿宋_GB2312"
+      title_font: "方正小标宋简体"
+      heading_levels: 3
+      numbering_style: "chinese_nested"
+    typical_length: [800, 1800]
+    tone: "技术规范"
+
+  - name: "评标办法"
+    structure:
+      - "评标方法"
+      - "评分标准"
+      - "废标条件"
+    format_style:
+      font: "仿宋_GB2312"
+      title_font: "方正小标宋简体"
+      heading_levels: 3
+      numbering_style: "chinese_nested"
+    typical_length: [500, 1000]
+    tone: "政务公文"
+
+  - name: "合同条款"
+    structure:
+      - "通用条款"
+      - "专用条款"
+      - "违约责任"
+    format_style:
+      font: "仿宋_GB2312"
+      title_font: "方正小标宋简体"
+      heading_levels: 3
+      numbering_style: "chinese_nested"
+    typical_length: [800, 1500]
+    tone: "法律合同"
+
+quality_markers:
+  - "采购清单完整无遗漏"
+  - "技术参数有明确指标和检验方法"
+  - "商务条款无歧义"
+  - "验收标准可量化"

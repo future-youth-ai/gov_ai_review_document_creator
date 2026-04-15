@@ -1,0 +1,69 @@
+doc_type: engineering
+template_id: template_001
+name: "标准工程施工招标文件"
+
+sections:
+  - name: "招标公告"
+    structure:
+      - "项目基本信息（项目名称、招标编号、建设地点、工程规模、资金来源）"
+      - "投标人资格要求（资质等级、类似业绩、财务状况）"
+      - "招标文件获取方式（时间、地点、费用）"
+      - "投标文件递交要求（截止时间、地点、密封要求）"
+      - "开标信息（时间、地点、开标程序）"
+    format_style:
+      font: "仿宋_GB2312"
+      title_font: "方正小标宋简体"
+      heading_levels: 3
+      numbering_style: "chinese_nested"
+    typical_length: [800, 1500]
+    tone: "政务公文"
+
+  - name: "评标办法"
+    structure:
+      - "评标方法（综合评估法/经评审的最低投标价法）"
+      - "评分标准（技术、商务、价格权重及细则）"
+      - "废标条件"
+    format_style:
+      font: "仿宋_GB2312"
+      title_font: "方正小标宋简体"
+      heading_levels: 3
+      numbering_style: "chinese_nested"
+    typical_length: [600, 1200]
+    tone: "政务公文"
+
+  - name: "合同条款及格式"
+    structure:
+      - "通用合同条款"
+      - "专用合同条款"
+      - "违约责任与争议解决"
+      - "合同附件格式"
+    format_style:
+      font: "仿宋_GB2312"
+      title_font: "方正小标宋简体"
+      heading_levels: 3
+      numbering_style: "chinese_nested"
+    typical_length: [1000, 2000]
+    tone: "法律合同"
+
+  - name: "工程技术要求"
+    structure:
+      - "工程概况"
+      - "技术标准和规范"
+      - "施工技术要求"
+      - "材料设备要求"
+      - "验收标准"
+      - "质量保证期"
+    format_style:
+      font: "仿宋_GB2312"
+      title_font: "方正小标宋简体"
+      heading_levels: 3
+      numbering_style: "chinese_nested"
+    typical_length: [1200, 2500]
+    tone: "技术规范"
+
+quality_markers:
+  - "条款编号连续且层级清晰"
+  - "技术参数有明确数值范围"
+  - "时间节点有精确日期"
+  - "金额有大写和小写双标注"
+  - "引用法规标准有完整名称和文号"
