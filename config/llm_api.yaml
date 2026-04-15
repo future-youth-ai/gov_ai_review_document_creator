@@ -1,0 +1,39 @@
+# config/llm_api.yaml
+# LLM API配置 - 修改此文件即可切换模型和调整参数
+
+providers:
+  # OpenAI
+  openai:
+    api_key: "${OPENAI_API_KEY}"
+    base_url: "https://api.openai.com/v1"
+    models:
+      default: "gpt-4o"
+      fast: "gpt-4o-mini"
+
+  # Anthropic
+  anthropic:
+    api_key: "${ANTHROPIC_API_KEY}"
+    base_url: "https://api.anthropic.com"
+    models:
+      default: "claude-sonnet-4-20250514"
+      fast: "claude-haiku-4-5-20251001"
+
+  # DeepSeek
+  deepseek:
+    api_key: "${DEEPSEEK_API_KEY}"
+    base_url: "https://api.deepseek.com/v1"
+    models:
+      default: "deepseek-chat"
+
+# 默认使用的provider和model
+active_provider: "openai"
+active_model: "default"
+
+# 生成参数
+generation:
+  temperature: 0.8
+  max_tokens: 8000
+  timeout: 120
+  retry:
+    max_attempts: 3
+    backoff: 2
